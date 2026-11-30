@@ -1,6 +1,11 @@
+---
+paths:
+  - "**/*.py"
+---
+
 # Code Review Standards (Python / FastAPI)
 
-Extends root `CLAUDE.md`. All universal rules apply.
+Use these rules together with `code-review.md`.
 
 ## Types
 - No `Any` from `typing` — use `TypeVar`, `Union`, `Literal`, or proper Pydantic models

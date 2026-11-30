@@ -1,6 +1,11 @@
+---
+paths:
+  - "**/*.{ts,tsx}"
+---
+
 # Code Review Standards (React / TypeScript)
 
-Extends root `CLAUDE.md`. All universal rules apply.
+Use these rules together with `code-review.md`.
 
 ## TypeScript
 - `as` casting is a last resort — if you need it, the type upstream is wrong
